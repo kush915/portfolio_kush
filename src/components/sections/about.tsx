@@ -21,7 +21,7 @@ interface SkillCol {
 
 export default function About() {
   const metrics = [
-    { icon: <Trophy className="text-[#F4B400]" size={22} />, value: "20+", label: "Projects Completed" },
+    { icon: <Trophy className="text-[#F4B400]" size={22} />, value: "2", label: "Projects Completed" },
     { icon: <FileText className="text-[#F4B400]" size={22} />, value: "5+", label: "Certifications" },
     { icon: <Code className="text-[#F4B400]" size={22} />, value: "3 Yrs", label: "Coding Experience" },
     { icon: <Clock className="text-[#F4B400]" size={22} />, value: "1000+", label: "Hours Learning" },
